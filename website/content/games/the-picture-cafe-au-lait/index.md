@@ -18,7 +18,7 @@ tags:
 updatedAt: '2026-12-22'
 year: '2026'
 cover: >-
-  https://raw.githubusercontent.com/ImNotDanish05/kuvart_public/main/website/images/games/the-picture-cafe-au-lait/mxyqciil-70430a93.jpg
+  https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414020/capsule_616x353.jpg
 ---
 ![The Picture of Café au lait key art](https://raw.githubusercontent.com/ImNotDanish05/kuvart_public/main/website/images/games/the-picture-cafe-au-lait/mxyqciil-70430a93.jpg)
 ## About the Original Game
