@@ -25,7 +25,7 @@ cover: images/games/the-picture-cafe-au-lait/mxyqciil-70430a93.jpg
 
 **The Picture of Café au lait** is a free-to-play indie visual novel developed by **AstralSeal** and released on [Steam](https://store.steampowered.com/app/2414020/The_Picture_of_Caf_au_lait/) on July 7, 2023.
 
-The story follows **Takeomi Takagi**, a third-year high school student and the last remaining member of his school's Art Club, who wants to win an art competition before graduation. His plans unravel when **Itsuki Eimi**, a cheerful junior from the Basketball Club, accidentally ruins his painting. That mishap opens a coming-of-age romance between the two.
+The story follows **Takeomi Takagi**, a third-year high school student and the last remaining member of his school's Art Club, who wants to win an art competition before graduation. His plans unravel when **Itsuki Eimi**, a cheerful junior from the Basketball Club, accidentally ruins his painting... That mishap opens a coming-of-age romance between the two.
 
 ## Limitation
 
