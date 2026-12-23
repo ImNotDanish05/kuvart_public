@@ -1,5 +1,5 @@
 ---
-title: 'Math Parkour '
+title: "Math Parkour"
 slug: math-parkour
 doc: index
 order: 0
@@ -12,11 +12,14 @@ status: Released
 featured: false
 tags:
   - roblox
-  - Indie
-  - Parkour
+  - parkour
+  - obby
+  - math
+  - speedrun
+  - indie
 updatedAt: '2026-12-23'
 year: '2026'
-cover: images/games/math-parkour/mxzmkgol-63128709.jpeg
+cover: images/games/math-parkour/mxzn3n8q-55feee33.webp
 ---
 ## About the Game
 
