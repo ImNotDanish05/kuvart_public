@@ -1,8 +1,10 @@
 ---
-  A  parkour game created by the studio Kuvart on the Roblox platform, featuring
+title: "Math Parkour"
+summary: >-
+  A parkour game created by the studio Kuvart on the Roblox platform, featuring
   a mathematics theme. Players must navigate through parkour challenges and
   answer math questions before they can advance to the next stage.
-status: Released
+status: "Released"
 year: "2026"
 featured: false
 cover: "images/games/math-parkour/mxzn3n8q-55feee33.webp"
