@@ -15,7 +15,7 @@ tags:
   - romance
   - indonesia
   - english
-updatedAt: '2026-12-23'
+updatedAt: '2026-12-24'
 year: '2026'
 cover: images/games/the-picture-cafe-au-lait/mxyqciil-70430a93.jpg
 ---
@@ -29,7 +29,7 @@ The story follows **Takeomi Takagi**, a third-year high school student and the l
 
 ## Limitation
 
-The original release only tells its story in **Thai**, with no language switch option in the settings menu. Only the basic UI appears in English, which makes the story difficult to follow for international players.
+The original release only tells its story in **Thai**, with no language switch option in the settings menu. Only the basic UI appears in English, which makes the story difficult to follow for international players...
 
 ## KUVART's Translation Project
 
